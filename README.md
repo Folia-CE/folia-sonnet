@@ -1,3 +1,6 @@
+> [!WARNING]  
+> **本项目已停止维护。** 新用户请移步到 <https://github.com/furry-maimai-fork/folia-lite>。
+
 # Folia-Sonnet
 
 将 Folia 打包到 Android 平台的实验性项目。它不是官方 Android 客户端，也不代表 Folia 主项目的移动端计划；本仓库版本基于 **Folia-major 0.7.29**（社区版 `0.7.29.2`），仓库地址 [Folia-CE/folia-sonnet](https://github.com/Folia-CE/folia-sonnet)。
